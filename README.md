@@ -3,7 +3,7 @@
   <h1>Ikutin Boengkoes</h1>
   <p><strong>Peta Kuliner Terpercaya ala Boengkoes Network</strong></p>
   
-  [![Vercel](https://img.shields.io/badge/Deploy-Vercel-black?style=flat-square&logo=vercel)](https://ikutin-boengkoes.farhan-adiyasa.site)
+  [![Vercel](https://img.shields.io/badge/Deploy-Vercel-black?style=flat-square&logo=vercel)](https://boengkoes-maps.vercel.app)
   [![React](https://img.shields.io/badge/React-19-blue?style=flat-square&logo=react)](https://react.dev)
   [![Vite](https://img.shields.io/badge/Vite-6-646CFF?style=flat-square&logo=vite)](https://vitejs.dev)
   [![Supabase](https://img.shields.io/badge/Supabase-Database-3ECF8E?style=flat-square&logo=supabase)](https://supabase.com)
