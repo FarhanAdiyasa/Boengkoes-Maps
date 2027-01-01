@@ -80,8 +80,9 @@ const MapView = forwardRef<MapViewHandle, Props>(({ userLocation, restaurants, o
       }).setView([userLocation.latitude, userLocation.longitude], 15);
 
       // Add Tile Layer
-      window.L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
+      window.L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
         maxZoom: 19,
+        attribution: '&copy; OpenStreetMap contributors',
       }).addTo(mapRef.current);
 
       // Create User Marker
